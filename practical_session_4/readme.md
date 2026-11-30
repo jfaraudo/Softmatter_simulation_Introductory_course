@@ -1,6 +1,6 @@
 ## Simulation of a single molecule force clamp experiment
 
-Using the custom forces feature of OpenMM, we simulate a single-molecule experiment in which we pull with a molecule with a force that varies slowly from 0 to several hundreds of pN.  
+Using the custom forces feature of OpenMM, we simulate a single-molecule experiment (typically done with optical tweezers) in which we pull with a molecule with a force that varies slowly from 0 to several hundreds of pN.  
 In this way we obtain a force vs extension curve that shows molecule elasticity and conformational transitions.
 
 The example is made using a short peptide, deca-[alanine](https://en.wikipedia.org/wiki/Alanine).  
