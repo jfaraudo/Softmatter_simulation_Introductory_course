@@ -12,7 +12,7 @@ The example is related (but not based on) this two free energy calculation tutor
 
 Some good reading about single molecule experiments with optical tweezers can be found [here](https://www.nature.com/articles/nphoton.2011.100) and [here](https://www.sciencedirect.com/science/article/pii/S0092867418315113)
 
-| Folded pic               | Unfolded pics               |
+| Folded                 | Unfolded               |
 | ---------------------- | ---------------------- |
 | ![folded](folded.png) | ![unfolded](unfolded.png) |
 
