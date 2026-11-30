@@ -14,3 +14,4 @@ Some good reading about single molecule experiments with optical tweezers can be
 
 <img src="https://github.com/jfaraudo/Softmatter_simulation_Introductory_course/blob/main/practical_session_4/folded.png" width="400">
 
+<img src="https://github.com/jfaraudo/Softmatter_simulation_Introductory_course/blob/main/practical_session_4/unfolded.png" width="400">
