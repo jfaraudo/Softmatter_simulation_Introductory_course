@@ -12,6 +12,8 @@ The example is related (but not based on) this two free energy calculation tutor
 
 Some good reading about single molecule experiments with optical tweezers can be found [here](https://www.nature.com/articles/nphoton.2011.100) and [here](https://www.sciencedirect.com/science/article/pii/S0092867418315113)
 
-<img src="https://github.com/jfaraudo/Softmatter_simulation_Introductory_course/blob/main/practical_session_4/folded.png" width="400">
+| Folded pic               | Unfolded pics               |
+| ---------------------- | ---------------------- |
+| ![folded](folded.png) | ![unfolded](unfolded.png) |
 
-<img src="https://github.com/jfaraudo/Softmatter_simulation_Introductory_course/blob/main/practical_session_4/unfolded.png" width="400">
+
