@@ -1,1 +1,1 @@
-Coarse-Grain simulation
+Coarse-Grain simulations of heteropolymers
