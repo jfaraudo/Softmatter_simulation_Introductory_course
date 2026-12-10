@@ -1,5 +1,5 @@
-## Coarse-Grain simulations of heteropolymers
-# Objective
+# Coarse-Grain simulations of heteropolymers
+## Objective
 This notebook employs the custom forces feature available in OpenMM to simulate a coarse-grain model of polymers with custom interactions between the polymer monomers. Each monomer is represented by a **bead** (so the model is not atomisticlaly detailed) and it is useful as a a generic model for **general properties** of self-assembly of polyerms with a given architecture.
 
 <div class="alert alert-success" role="alert">
