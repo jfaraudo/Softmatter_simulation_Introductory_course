@@ -1,8 +1,15 @@
 # Coarse-Grain simulations of heteropolymers
 ## Objective
-We will employ the custom forces feature available in OpenMM to simulate a coarse-grain model of polymers with custom interactions between the polymer monomers. Each monomer is represented by a **bead** (so the model is not atomisticaly detailed). This is useful as a a generic model for **general properties** of self-assembly of polymers with a given architecture.
+We want to simulate/predict the rich self-assembly behaviour of heteropolymers:
 
 ![selfassembledstructures](blockcopolymers.png)
+
+This rich behaviour rises simply by the organization of two different kind of monomers (for example one hydrophobic and the other one hydrophilic).
+
+![classification](types_heteropolymers.png)
+
+## Methods
+We will employ the custom forces feature available in OpenMM to simulate a coarse-grain model of polymers with custom interactions between the polymer monomers. Each monomer is represented by a **bead** (so the model is not atomisticaly detailed). This is useful as a a generic model for **general properties** of self-assembly of polymers with a given architecture.
 
 We will consider short linear heteropolymers, with two types of blocks (P and C), which are organized as block copolymers in structures like this:
 
