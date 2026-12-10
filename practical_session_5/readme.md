@@ -2,6 +2,8 @@
 ## Objective
 This notebook employs the custom forces feature available in OpenMM to simulate a coarse-grain model of polymers with custom interactions between the polymer monomers. Each monomer is represented by a **bead** (so the model is not atomisticaly detailed). This is useful as a a generic model for **general properties** of self-assembly of polyerms with a given architecture.
 
+![selfassembledstructures](blockcopolymers.png)
+
 We will consider short linear heteropolymers, with two types of blocks (P and C), which are organized as block copolymers in structures like this:
 
  ![polymerCGmodel](image.png)
