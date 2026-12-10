@@ -4,7 +4,7 @@ We want to simulate/predict the rich self-assembly behaviour of heteropolymers:
 
 ![selfassembledstructures](blockcopolymers.png)
 
-This rich behaviour rises simply by the organization of two different kind of monomers (for example one hydrophobic and the other one hydrophilic).
+This rich behaviour arises simply by the organization of two different kind of monomers (for example one hydrophobic and the other one hydrophilic).
 
 ![classification](types_heteropolymers.png)
 
