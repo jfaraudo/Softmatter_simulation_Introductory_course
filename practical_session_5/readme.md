@@ -21,4 +21,4 @@ We will consider short linear heteropolymers, with two types of blocks (P and C)
 
 ## References
 - For basic concepts of polymers see this [LibreText link](https://eng.libretexts.org/Workbench/Materials_Science_for_Electrical_Engineering/10%3A_Polymer_Properties/10.02%3A_Polymers_and_Plastics)
-- Excellent reviews on Self Assembly of polymers in [Chem Soc Rev](https://pubs.rsc.org/cs/article/41/18/5969/367471/Self-assembly-of-block-copolymers) , [Science](https://www.science.org/doi/10.1126/science.1091064) and [ANIE](https://onlinelibrary.wiley.com/doi/10.1002/1521-3773(20020301)41:5%3C688::AID-ANIE688%3E3.0.CO;2-3) journals.
+- Excellent reviews on Self Assembly of polymers in [Chem Soc Rev](https://pubs.rsc.org/cs/article/41/18/5969/367471/Self-assembly-of-block-copolymers) , [Science](https://www.science.org/doi/10.1126/science.1091064) and [ANIE](https://onlinelibrary.wiley.com/doi/10.1002/1521-3773(20020301)41:5%3C688::AID-ANIE688%3E3.0.CO;2-3) journals. An alternative link is [here](https://saco.csic.es/s/xQp9rMbjaRqcZXx)
